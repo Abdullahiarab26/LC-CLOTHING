@@ -1,0 +1,47 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body{
+    background-color: azure;
+    text-align: center;
+}
+
+.shoe{
+    color: orange;
+
+}
+
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding: 30px;
+}
+
+.item{
+    width: 200px;
+    padding: 20px;
+    border: 2px solid slateblue;
+}
+
+
+.item img{
+    width: 100%;
+    height: auto;
+}
+
+.item p{
+    font-size: 1.1em;
+    font-weight: bold;
+}
+
+footer{
+    background-color: orange;
+    padding: 20px;
+}
